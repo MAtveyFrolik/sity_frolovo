@@ -1,0 +1,217 @@
+/* Documents Page */
+.page-header {
+  padding: 60px 40px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.page-header h1 {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+
+.page-header p {
+  font-size: 16px;
+  color: var(--text-gray);
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.tabs {
+  display: flex;
+  gap: 16px;
+  padding: 0 40px;
+  max-width: 1440px;
+  margin: 0 auto 32px;
+}
+
+.tab {
+  padding: 12px 24px;
+  background: #fff;
+  border-radius: 4px;
+  color: var(--text-gray);
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid var(--border-color);
+  text-decoration: none;
+}
+
+.tab.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.docs-container {
+  padding: 0 40px;
+  max-width: 1440px;
+  margin: 0 auto 60px;
+}
+
+.docs-table {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.docs-header {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr;
+  padding: 16px 24px;
+  color: var(--text-gray);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.doc-row {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr;
+  padding: 24px;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.doc-row:last-child {
+  border-bottom: none;
+}
+
+.doc-info h3 {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  color: var(--primary);
+  margin-bottom: 8px;
+  font-weight: 600;
+  padding-right: 24px;
+}
+
+.doc-num {
+  display: inline-block;
+  background: #f0f2f5;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: var(--text-gray);
+}
+
+.doc-date, .doc-size {
+  color: var(--text-dark);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.doc-format svg {
+  width: 24px;
+  height: 24px;
+  color: #E22B26; /* PDF Red */
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+  padding: 0 24px;
+}
+
+.page-info {
+  color: var(--text-gray);
+  font-size: 13px;
+}
+
+.page-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.page-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 4px;
+  color: var(--text-dark);
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.page-btn.active {
+  background: var(--primary);
+  color: #fff;
+}
+
+.page-btn:not(.active):hover {
+  background: #f0f2f5;
+}
+
+
+/* Responsive docs.css */
+@media (max-width: 1024px) {
+  .page-header {
+    padding: 40px 24px;
+  }
+  .tabs {
+    padding: 0 24px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 16px;
+  }
+  .docs-container {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 32px 16px;
+  }
+  .page-header h1 {
+    font-size: 32px;
+  }
+  .tabs {
+    padding: 0 16px;
+  }
+  .docs-container {
+    padding: 0 16px;
+  }
+  .docs-header {
+    display: none;
+  }
+  .doc-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    position: relative;
+    padding: 16px;
+  }
+  .doc-info {
+    margin-bottom: 8px;
+  }
+  .doc-format {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+  }
+  .doc-date::before {
+    content: 'ДАТА: ';
+    font-size: 11px;
+    color: var(--text-gray);
+  }
+  .doc-size::before {
+    content: 'РАЗМЕР: ';
+    font-size: 11px;
+    color: var(--text-gray);
+  }
+  .pagination {
+    flex-direction: column;
+    gap: 16px;
+  }
+}

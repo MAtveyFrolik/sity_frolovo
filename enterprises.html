@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Предприятия - Цифровой портал города Фролово</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/main.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <a href="/" class="logo">
+      <img src="/images/logo.png" alt="Герб Фролово" style="width: 32px; height: 32px; object-fit: contain;" />
+      ФРОЛОВО
+    </a>
+    <button class="icon-btn mobile-menu-btn mobile-only flex" style="display: none;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav class="main-nav">
+      <a href="/about.html">О городе</a>
+      <a href="/events.html">События</a>
+      <a href="/attractions.html">Достопримечательности</a>
+      <a href="/enterprises.html" class="active">Предприятия</a>
+      <a href="/documents.html">Документы</a>
+      <a href="#">Информация</a>
+      <a href="#">Обратная связь</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+      <button class="icon-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </button>
+      <a href="/profile.html" class="icon-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- News -->
+  <section class="news" style="min-height: calc(100vh - 400px); padding-top: 80px;">
+    <div class="section-header">
+      <h2>Городские новости</h2>
+    </div>
+    <div class="news-section">
+      <div class="news-list">
+        <div class="news-item">
+          <img src="/images/news1.jpg" alt="Новость 1" />
+          <h3>Новый проект осветительной инфраструктуры завершен в центральном районе</h3>
+        </div>
+        <div class="news-item">
+          <img src="/images/news2.jpg" alt="Новость 2" />
+          <h3>Открыта регистрация на внеурочную программу по цифровому искусству</h3>
+        </div>
+        <div class="news-item">
+          <img src="/images/news3.jpg" alt="Новость 3" />
+          <h3>Фролово принимает новые инициативы по зеленой энергии для общественных зданий</h3>
+        </div>
+      </div>
+      <div class="news-stats">
+        <h3>2024</h3>
+        <div class="stat-item">
+          <div class="stat-circle">82%</div>
+          <div class="stat-text">Уровень занятости</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-circle c-65">65%</div>
+          <div class="stat-text">Цифровые услуги</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-circle c-94">94%</div>
+          <div class="stat-text">Качество<br>инфраструктуры</div>
+        </div>
+        <button class="btn btn-white">Скачать полный отчет</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h3>Город Фролов</h3>
+        <p>Официальный портал администрации города Фролово. Единое окно для взаимодействия граждан и власти.</p>
+      </div>
+      <div class="footer-col">
+        <h3 style="font-size: 14px; text-transform: uppercase; color: var(--text-gray); margin-bottom: 24px;">Порталы</h3>
+        <a href="#">Региональный портал</a>
+        <a href="#">Карта сайта</a>
+      </div>
+      <div class="footer-col">
+        <h3 style="font-size: 14px; text-transform: uppercase; color: var(--text-gray); margin-bottom: 24px;">Право</h3>
+        <a href="#">Политика конфиденциальности</a>
+        <a href="#">Антикоррупция</a>
+        <a href="#">Доступность</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2024 Администрация города Фролово.</div>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay">
+    <div class="mobile-menu-header">
+      <a href="/" class="logo">
+        <img src="/images/logo.png" alt="Герб Фролово" style="width: 32px; height: 32px; object-fit: contain;" />
+        ФРОЛОВО
+      </a>
+      <button class="icon-btn mobile-menu-close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav">
+      <a href="/" class="active">О городе</a>
+      <a href="/events.html">События</a>
+      <a href="/attractions.html">Достопримечательности</a>
+      <a href="/enterprises.html">Предприятия</a>
+      <a href="/documents.html">Документы</a>
+      <a href="#">Информация</a>
+      <a href="#">Обратная связь</a>
+      <a href="/profile.html">Личный кабинет</a>
+    </nav>
+  </div>
+<script type="module" src="/main.js"></script>
+</body>
+</html>
